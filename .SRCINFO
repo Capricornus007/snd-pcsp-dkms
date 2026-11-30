@@ -1,15 +1,15 @@
 pkgbase = snd-pcsp-dkms
 	pkgdesc = An in-tree driver for the PC speaker which allows it to act like a primitive sound card (DKMS)
-	pkgver = 7.3.6
+	pkgver = 7.3.7
 	pkgrel = 1
 	url = https://www.kernel.org/
 	arch = x86_64
 	license = GPL2
 	depends = dkms
 	conflicts = snd-pcsp
-	source = https://www.kernel.org/pub/linux/kernel/v7.x/linux-7.3.6.tar.xz
+	source = https://www.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz
 	source = dkms.conf
-	sha512sums = 2fe38d23748aaf916a15e57b1e3ac44191d70a1cd006dc1a1fc2e2ae4827275bc36cecf2a3d45e11cc979da85ab33cbfbc8d1270da3738929fa8032527a410ff
+	sha512sums = 059559fee90cab22a85530deb5c336633be7f710691bf242e05082d48820b8e56c9335cf2e0c87dbadf5fd562fd0c0a2aa2f539931129dc4437e53bf56ace0d6
 	sha512sums = 77a0678e6f1d1eaa7552daa4b8d950afa92d52210fc6fd9d1a17db839408f2fd85fd75334a5cfa0d4589d708c633dc000e5a553f5d9720d0a9cb6474208dc16b
 
 pkgname = snd-pcsp-dkms
